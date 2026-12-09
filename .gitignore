@@ -26,3 +26,8 @@ CubismSdkForNative/
 Thumbs.db
 *.swp
 *~
+
+# Signing secrets
+*.jks
+*.keystore
+keystore.properties
